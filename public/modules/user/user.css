@@ -1,0 +1,38 @@
+.fgta5-gridview-row[data-isdisabled="true"] {
+	background-color: #ccc;
+}
+
+.fgta5-gridview-row[data-isdisabled="true"] td {
+	color: #999;
+}
+
+
+.btn-setpassword {
+	margin-left: 10px;
+}
+
+
+/* big screen */
+@media screen and (min-width: 501px) {
+
+	#userHeaderEdit-obj_user_isdev-container .fgta5-checkbox-caption,
+	#userHeaderEdit-obj_user_isshowallprogram-container .fgta5-checkbox-caption {
+		display: block;
+	}
+
+
+	#userHeaderEdit-obj_user_isdev-container .fgta5-checkbox,
+	#userHeaderEdit-obj_user_isshowallprogram-container .fgta5-checkbox {
+		margin-top: 0;
+	}
+}
+
+
+/* small screen */
+@media screen and (max-width: 500px) {
+
+	#userHeaderEdit-obj_user_isdev-container .fgta5-checkbox,
+	#userHeaderEdit-obj_user_isshowallprogram-container .fgta5-checkbox {
+		margin-top: 10px;
+	}
+}

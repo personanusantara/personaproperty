@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "checkJs": false,
+    "allowJs": true,
+    "module": "nodenext",
+    "target": "es2020",
+    "moduleResolution": "nodenext"
+  },
+  "include": [
+    "src"
+  ]
+}

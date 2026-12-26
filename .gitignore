@@ -140,19 +140,13 @@ vite.config.ts.timestamp-*
 
 
 
-public/modules/--*
-
-production.config.js
-
-run-prod.sh
-
-package-lock.json
-
-fgta5framework.code-workspace
-
-containers/.data
-
+# Project
 .DS_Store
 .vscode
-
+.zed
+public/modules/--*
+production.config.js
+run-prod.sh
+start-prod.sh
+package-lock.json
 public/local
